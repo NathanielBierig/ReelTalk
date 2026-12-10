@@ -1,9 +1,13 @@
-<p align="center">
-  <img src="docs/hero.jpg" alt="Reel Talk: your friends' reels are the cards" width="100%">
-</p>
+# Reel Talk
+
+### 🎬 [**Play now →**](https://reeltalk.netanelbie.workers.dev)
+
+No account, no install, no setup. Open the link on a TV or laptop, scan the QR code with your phone, play.
+
+---
 
 <p align="center">
-  <a href="https://reeltalk.netanelbie.workers.dev"><img alt="Play now" src="https://img.shields.io/badge/Play%20now-reeltalk.netanelbie.workers.dev-FEDA75?style=for-the-badge&labelColor=1B0A24"></a>
+  <img src="docs/hero.jpg" alt="Reel Talk: your friends' reels are the cards" width="100%">
 </p>
 
 <p align="center">
