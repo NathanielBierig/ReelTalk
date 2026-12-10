@@ -6,6 +6,15 @@
 
 No app, no account. One person opens the link and creates a room. Everyone else scans the QR code (or types the room code) on their phone.
 
+<p align="center">
+  <img src="docs/screens/tv-lobby.webp" alt="TV lobby with QR code" width="49%">
+  <img src="docs/screens/tv-verdict.webp" alt="TV verdict screen" width="49%">
+</p>
+<p align="center">
+  <img src="docs/screens/phone-answer.webp" alt="Phone: write your take" width="24%">
+  <img src="docs/screens/phone-vote.webp" alt="Phone: vote your fave" width="24%">
+</p>
+
 ## How it works
 
 1. **Add reels.** Everyone drops in 3 to 5 reels (host picks). Each link is checked on submit.
