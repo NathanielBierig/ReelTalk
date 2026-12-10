@@ -12,9 +12,9 @@
   <img alt="3 to 12 players" src="https://img.shields.io/badge/players-3%20to%2012-FA7E1E?labelColor=1B0A24">
 </p>
 
-**Reel Talk** is a party game: Cards Against Humanity, but the black card is a friend's Instagram reel. A reel plays, everyone writes the funniest take on it, and **the person who sent the reel judges**. The crowd votes for a bonus point. Most points after the last reel wins.
+**Reel Talk** is a party game: Cards Against Humanity meets Jackbox, and the black card is a friend's Instagram reel. A reel plays, everyone writes the funniest take on it, and **the person who sent the reel judges**. The crowd votes for a bonus point. Most points after the last reel wins.
 
-No app, no account. Open the link, scan a QR code, play.
+No app, no account. Open the link, scan the QR code with your phone, play. You need **3 to 12 players**.
 
 ## How a round works
 
@@ -59,6 +59,12 @@ Stuck? The home screen, the join screen, the TV lobby and every phone screen hav
 | Crowd favorite (the take with the most votes, **4 or more players**; ties share it) | +1 |
 
 A take can win both for +2. With 3 players only the judge's pick scores.
+
+### Good to know
+
+- **Your own reel:** you judge it, so you can't answer or vote on it. Nobody can vote for their own take.
+- **Someone leaves:** their remaining reels are skipped. If the judge drops, the crowd favorite wins the round.
+- **Host settings (in the lobby):** 1 to 5 reels each, 30 to 90 seconds to write, 20 to 45 seconds to judge.
 
 ## Develop
 
